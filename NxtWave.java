@@ -37,3 +37,14 @@ public class NxtWave {
         System.out.println(result);
     }
 }
+
+/* 
+Python 
+Java 
+JavaScript/ypeScript 
+Swift 
+Rust 
+C/C++ 
+Go
+SQL
+*/
